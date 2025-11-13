@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contrato de Renovación del Cariño 💚</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section id="intro">
+            <h1>Feliz Primer Mes, Anna 💚</h1>
+            <p>Yo a ti te conozco de antes, y cada día me gusta más conocerte de nuevo.</p>
+            <button onclick="scrollToSection('gallery')">Descúbrelo 💌</button>
+        </section>
+
+        <section id="gallery">
+            <h2>Nuestros Momentos</h2>
+            <div class="gallery">
+                <img src="https://illustrations.popsy.co/violet/love-letter.svg" alt="Carta de amor">
+                <img src="https://illustrations.popsy.co/violet/couple.svg" alt="Pareja">
+                <img src="https://illustrations.popsy.co/violet/flowers.svg" alt="Flores">
+                <img src="https://illustrations.popsy.co/violet/heart-balloon.svg" alt="Globo corazón">
+            </div>
+            <button onclick="scrollToSection('cta')">Siguiente 💫</button>
+        </section>
+
+        <section id="cta">
+            <h2>Elige tu regalo virtual 🎁</h2>
+            <div class="cta-buttons">
+                <button onclick="showGift('💐')">Ramo</button>
+                <button onclick="showGift('🍫')">Chocolate</button>
+                <button onclick="showGift('💋')">Beso</button>
+            </div>
+            <div id="gift-display"></div>
+            <button onclick="scrollToSection('contract')">Continuar ❤️</button>
+        </section>
+
+        <section id="contract">
+            <h2>Contrato de Renovación del Cariño</h2>
+            <div class="contract-text">
+                <p>Por medio del presente documento se certifica que:</p>
+                <p><strong>Ray</strong> y <strong>Anna</strong> acuerdan renovar su contrato de cariño por un período indefinido.</p>
+                <ul>
+                    <li>Las risas seguirán siendo requisito semanal.</li>
+                    <li>Se mantiene vigente el derecho a abrazos infinitos.</li>
+                    <li>El "Te quiero" deberá actualizarse con mayor intensidad cada mes.</li>
+                    <li>Se aceptan miradas cómplices como forma de comunicación oficial.</li>
+                </ul>
+                <p>Firmado el 13 de noviembre, con cariño y complicidad 💚</p>
+                <button id="signButton" onclick="signContract()">Firmar renovación ❤️</button>
+                <p id="confirmation"></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Hecho con cariño por Ray 💚</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
